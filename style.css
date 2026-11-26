@@ -112,7 +112,7 @@ padding: 20px;
     background-color: rgba(0,0,0,0,7);
 
 }
-
+/* O que fazer agora?*/
 .modal-conteudo {
 background-color: #fff9e6;
 padding: 40px;
@@ -140,6 +140,8 @@ font-size: 2rem;
 display: grid;
 gap: 20px;
 }
+
+/* 2. Dicas Importantes*/
 .cartao-dica {
 background: var(--fundo-cartao);
 padding: 20px;
@@ -152,6 +154,8 @@ font-size: 1.4rem;
 margin-bottom: 5px;
 color: var(--primaria);
 }
+
+/*3. Diritos na Internet*/
 .caixa-direitos {
 background-color: #fff9e6;
 padding: 40px;
@@ -164,6 +168,7 @@ border: 2px dashed var(--primaria);
 
 }
 
+ /*--- SEÇÂO GOLPES---*/
 .alerta-golpe {
     list-style: none;
     display: grid;
@@ -182,6 +187,9 @@ border: 2px dashed var(--primaria);
     transition: background 0.2s;
 }
  .alerta-golpe li.hover{
+    background: #fff1f1;
+ }
+ .alerta-golpem.icone-alerta{
     font-size: 2.5rem;
     background: var(--branco);
     width:70px;
@@ -203,6 +211,7 @@ border: 2px dashed var(--primaria);
     margin-top: 50px;
  }
 
+ /*Ajuste para celular*/
  @media (max-width: 600px){
     body{
         font-size:20px
@@ -217,8 +226,6 @@ border: 2px dashed var(--primaria);
  }
 }
 
-html{ scroll-behavior: smooth;
-}
-
+/* Rolagem suave para o botão funcionar elegantemente*/
 html{ scroll-behavior: smooth;
 }
