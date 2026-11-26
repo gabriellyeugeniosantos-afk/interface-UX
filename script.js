@@ -5,7 +5,7 @@ let btnAjuda = document.querySelector (".modal-fundo");
 btnAjuda.addEventListener ("click", abreModal);
 btnFechar.addEventListener ("click", fechaModal);
 function abreModal () {
-    abreModal.style.display = "block";
+    Modal.style.display = "block";
 
 }
 
@@ -18,8 +18,12 @@ function fechaModal () {
 let tamanhoFonteAtual=16;
 const valorAdicionado=2;
 const valorSubtraido=2;
+
 let btnAumentaFonte= document.getElementByld("btnAumenta Texto");
 let btnDiminuiFonte= document.getElementByld("btnDiminui Texto");
+
+btnAumentaFonte.addEventListener("click", aumentaFonte);
+btnDiminuiFonte.addEventListener("click", diminuiFonte);
 
 function aumentaFonte(){
     tamanhoFonteAtual = tamanhoFonteAtual + valorAdicionado;
